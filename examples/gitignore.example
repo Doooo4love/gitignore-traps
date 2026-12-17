@@ -1,0 +1,14 @@
+# A deliberately trap-laden .gitignore. Run:
+#   gitignore-traps --file examples/gitignore.example
+build/
+!build/keep.txt
+*.log
+*.log
+src/**.py
+docs/generated
+dist\output
+*.tmp/   
+.*
+   
+ # not a comment, a pattern with a leading space
+!nothing-ignored-this.txt
